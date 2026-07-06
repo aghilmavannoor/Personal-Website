@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Aghil M | Deep Learning Intern</title>
+  <meta name="description" content="Academic portfolio and engineering showcase of Aghil M. Deep Learning, convolutional architectures, Bayesian Neural Networks, ocean data modeling, and clinical diagnostics.">
+  <meta name="keywords" content="Machine Learning, Deep Learning, BNN, CNN, INCOIS, NetCDF, Xarray, Python, Climatic forecasting, Melanoma classification">
+  <meta name="author" content="Aghil M">
+  
+  <!-- Styling Stylesheet -->
+  <link rel="stylesheet" href="./css/styles.css?v=2">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Ambient Glowing Orbs and Grids -->
+  <div class="bg-ambient">
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+  </div>
+  <div class="bg-grid-overlay"></div>
+
+  <!-- App Shell Container -->
+  <div class="app-container">
+    
+    <!-- Header Navigation -->
+    <header>
+      <div class="nav-container">
+        <a href="#home" class="logo" onclick="App.navigate('Home')">
+          AM<span>.RESEARCH</span>
+        </a>
+        <button class="mobile-menu-btn" aria-label="Toggle Navigation menu">&#9776;</button>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active" data-target="Home">Home</a></li>
+          <li><a href="#research" class="nav-link" data-target="Research">Research</a></li>
+          <li><a href="#projects" class="nav-link" data-target="Projects">Projects</a></li>
+          <li><a href="#datasets" class="nav-link" data-target="Datasets">Datasets</a></li>
+          <li><a href="#gallery" class="nav-link" data-target="Gallery">Gallery</a></li>
+          <li><a href="#cv" class="nav-link" data-target="CV">CV</a></li>
+          <li><a href="#contact" class="nav-link" data-target="Contact">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Main Content Switchboard -->
+    <main>
+
+      <!-- 1. HOME VIEW -->
+      <section id="home-view" class="page-view active">
+        <!-- Cinematic Full-screen Background Video -->
+        <div class="cinematic-hero">
+          <div class="video-bg-container">
+            <video autoplay loop muted playsinline class="cinematic-bg-video">
+              <source src="./create_a_animated_d_video_lik.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <div class="video-overlay-tint"></div>
+          </div>
+          
+          <div class="cinematic-content">
+            <span class="badge reveal-on-scroll">INCOIS DEEP LEARNING INTERN</span>
+            <h1 id="hero-name" class="reveal-on-scroll">Aghil M</h1>
+            <div class="role reveal-on-scroll" id="hero-title">Deep Learning Intern | ML Engineer</div>
+            <p class="statement reveal-on-scroll" id="hero-statement"></p>
+            <p id="hero-tagline" class="reveal-on-scroll" style="font-size: 1.05rem; margin-top: -1rem; margin-bottom: 2rem; color: var(--accent-cyan); font-family: var(--font-display);"></p>
+            
+            <div class="hero-ctas reveal-on-scroll">
+              <a href="#research" class="btn btn-primary" onclick="App.navigate('Research')">Explore Research</a>
+              <a href="./assets/aghil_resume.pdf" download="aghil_resume.pdf" class="btn btn-secondary">Download CV PDF</a>
+            </div>
+            
+            <div class="social-links reveal-on-scroll">
+              <a href="#" id="social-github" target="_blank" class="social-icon" aria-label="GitHub Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </a>
+              <a href="#" id="social-linkedin" target="_blank" class="social-icon" aria-label="LinkedIn Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="#" id="social-email" class="social-icon" aria-label="Email Contact Address">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </a>
+            </div>
+            
+            <div class="scroll-down-indicator">
+              <span class="mouse-wheel"></span>
+              <span class="scroll-text">Scroll to explore achievements</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="below-fold-content">
+          <!-- Animated statistics cards grid -->
+        <div class="stats-grid" id="stats-container">
+          <!-- Dynamically populated by app.js -->
+        </div>
+
+        <!-- Featured Research Highlights -->
+        <h2 class="section-title" style="margin-top: 8rem; margin-bottom: 3.5rem;">Featured Research Contributions</h2>
+        <div class="research-grid" id="home-research-grid" style="margin-top: 1rem;">
+          <!-- Dynamically populated by app.js -->
+        </div>
+      </div>
+      </section>
+
+      <!-- 2. RESEARCH VIEW -->
+      <section id="research-view" class="page-view">
+        <div id="research-list-container">
+          <h2 class="section-title">Peer-Reviewed Research Overview</h2>
+          <p style="margin-bottom: 2.5rem; max-width: 700px;">
+            Scientific investigations targeting safety, physical consistency, and model validation in deep architectures. Click on any research tract to review equations, codebases, metrics, and methodology.
+          </p>
+          <div class="research-grid" id="research-grid">
+            <!-- Dynamically populated by app.js -->
+          </div>
+        </div>
+        
+        <!-- Detailed single paper layout container -->
+        <div id="research-detail-container" style="display: none;"></div>
+      </section>
+
+      <!-- 3. PROJECTS VIEW -->
+      <section id="projects-view" class="page-view">
+        <div id="projects-list-container">
+          <h2 class="section-title">Deep Systems & Engineering Projects</h2>
+          <p style="margin-bottom: 2.5rem; max-width: 700px;">
+            Engineering focus on custom CUDA tiling routines, hardware compilers, and highly optimized ML middleware serving systems.
+          </p>
+          <div class="projects-grid" id="projects-grid">
+            <!-- Dynamically populated by app.js -->
+          </div>
+        </div>
+        
+        <!-- Detailed single project layout container -->
+        <div id="projects-detail-container" style="display: none;"></div>
+      </section>
+
+
+      <!-- 6. DATASETS VIEW -->
+      <section id="datasets-view" class="page-view">
+        <h2 class="section-title">Scientific Dataset Catalogs</h2>
+        <p style="margin-bottom: 2.5rem; max-width: 700px;">
+          Curated open-access databases containing labeled dermatoscopic imagery paired with clinical uncertainty metrics and global Oceanic gridded vector indices.
+        </p>
+        <div id="dataset-list">
+          <!-- Dynamically populated by app.js -->
+        </div>
+      </section>
+
+
+
+
+      <!-- 10. GALLERY VIEW -->
+      <section id="gallery-view" class="page-view">
+        <h2 class="section-title">Scientific Visualization & Diagnostics Gallery</h2>
+        <p style="margin-bottom: 2.5rem; max-width: 700px;">
+          Exploring attributions, ocean currents, confusion matrix configurations, and deep neural graph layouts. Click on any panel to view details.
+        </p>
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Dynamically populated by app.js -->
+        </div>
+      </section>
+
+      <!-- 11. CV VIEW -->
+      <section id="cv-view" class="page-view">
+        <div id="cv-container">
+          <!-- Dynamically populated by app.js -->
+        </div>
+      </section>
+
+      <!-- 12. CONTACT VIEW -->
+      <section id="contact-view" class="page-view">
+        <h2 class="section-title">Establish Communication</h2>
+        <p style="margin-bottom: 2.5rem; max-width: 700px;">
+          Send inquiries regarding collaboration, open source development, or PhD sponsorships using the console diagnostic below.
+        </p>
+        
+        <div class="contact-layout">
+          <!-- Contact form -->
+          <div class="glass-panel">
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Researcher Name / Entity</label>
+                <input type="text" id="contact-name" placeholder="Dr. Arthur Dent" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Communication Email</label>
+                <input type="email" id="contact-email" placeholder="dent@research.org" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Inquiry Abstract (Message Body)</label>
+                <textarea id="contact-message" placeholder="Draft your research context or technical enquiry here..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Dispatch Payload</button>
+              <div class="form-status" id="form-status"></div>
+            </form>
+          </div>
+          
+          <!-- Profile stats details card -->
+          <div class="contact-info-block">
+            <div class="glass-panel contact-card-grid">
+              <div class="contact-card">
+                <span class="contact-card-label">Primary Location</span>
+                <span class="contact-card-val">Mavannoor (House), Cherukulathoor (Post), Cherukulathoor, Peruvayal, Kozhikode - 673008, Kerala, India</span>
+              </div>
+              <div class="contact-card">
+                <span class="contact-card-label">Email Node</span>
+                <a href="mailto:aghilmavannoor@gmail.com" class="contact-card-val">aghilmavannoor@gmail.com</a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-card-label">Phone Node</span>
+                <a href="tel:+919446661027" class="contact-card-val">+91 9446661027</a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-card-label">GitHub Node</span>
+                <a href="https://github.com/aghilmavannoor" target="_blank" class="contact-card-val">github.com/aghilmavannoor</a>
+              </div>
+              <div class="contact-card">
+                <span class="contact-card-label">LinkedIn Node</span>
+                <a href="https://www.linkedin.com/in/aghil-m-bbab97390" target="_blank" class="contact-card-val">linkedin.com/in/aghil-m-bbab97390</a>
+              </div>
+            </div>
+            
+            <div class="glass-panel" style="padding: 1.5rem; border-left: 3px solid var(--accent-cyan);">
+              <h4 style="font-family:var(--font-display); font-size:0.9rem; margin-bottom:0.5rem;">Academic Integrity</h4>
+              <p style="font-size:0.8rem; margin:0; line-height:1.5;">All code is governed by standard open-source licenses (MIT, BSD, Apache 2.0). All pre-prints are accessible via arXiv under open-distribution conditions.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer>
+      <div class="footer-container">
+        <div>&copy; 2026 Aghil M. INCOIS Ocean Data Modeling Group.</div>
+        <div style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">
+          Compiled: Jul 2026 &bull; Hardware: HPC Clustered Nodes
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Lightbox Modal for Gallery Visualizations -->
+    <div class="lightbox" id="gallery-lightbox">
+      <button class="lightbox-close" onclick="App.closeLightbox()" aria-label="Close Lightbox Modal">&times;</button>
+      <div class="lightbox-content">
+        <div class="lightbox-figure-container">
+          <!-- Injected SVG -->
+        </div>
+        <div class="lightbox-details">
+          <h3 class="lightbox-title">Visual Map</h3>
+          <p class="lightbox-desc">Detailed diagnostic annotation...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Details Interactive Modal -->
+    <div id="stats-modal" class="modal-overlay" onclick="if(event.target === this) App.closeStatsModal()">
+      <div class="modal-content">
+        <button class="modal-close-btn" onclick="App.closeStatsModal()" aria-label="Close Stats Modal">&times;</button>
+        <h3 id="stats-modal-title">Statistic Info</h3>
+        <p id="stats-modal-desc"></p>
+        <div id="stats-modal-body"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Javascript Modules Injection -->
+  <script src="./js/data.js?v=2"></script>
+  <script src="./js/neural-network.js"></script>
+  <script src="./js/charts.js"></script>
+  <script src="./js/components.js"></script>
+  <script src="./js/app.js?v=2"></script>
+</body>
+</html>
